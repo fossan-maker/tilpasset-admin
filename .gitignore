@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node/Composer (in case)
+node_modules/
+vendor/
+
+# WordPress uploads and caches
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/upgrade-temp-backup/
+
+# Logs and backups
+wp-content/debug.log
+*.log
+*.sql
+*.sql.gz
+*.zip
+
+# IDE/editor
+.idea/
+.vscode/
+*.code-workspace
+
+# Misc
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+
